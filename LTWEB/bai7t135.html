@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tham gia Workshop HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        form {
+            max-width: 600px;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            padding: 10px 15px;
+            border: 1px solid #ccc;
+        }
+        legend {
+            font-weight: bold;
+        }
+        .form-group {
+            margin-bottom: 12px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input[type="text"], input[type="email"], select, textarea {
+            width: 100%;
+            padding: 6px;
+            box-sizing: border-box;
+        }
+        .radio-checkbox-group {
+            margin-bottom: 10px;
+        }
+        .radio-checkbox-group label {
+            display: inline;
+            margin-right: 15px;
+        }
+        textarea {
+            resize: vertical;
+            height: 80px;
+        }
+        .btn-group {
+            margin-top: 15px;
+        }
+        button, input[type="submit"], input[type="reset"] {
+            padding: 6px 12px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Đăng ký tham gia Workshop HTML</h2>
+
+    <form action="/submit-workshop" method="POST" autocomplete="on">
+        
+        <fieldset>
+            <legend>Thông tin cá nhân</legend>
+            
+            <div class="form-group">
+                <label for="fullname">Họ và tên:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Nhập họ tên đầy đủ">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="classroom">Lớp:</label>
+                <input type="text" id="classroom" name="classroom" list="class-list" placeholder="Chọn hoặc nhập lớp">
+                <datalist id="class-list">
+                    <option value="HTML5-01">
+                    <option value="HTML5-02">
+                    <option value="CSS3-01">
+                    <option value="JS-01">
+                </datalist>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Lựa chọn tham gia</legend>
+
+            <div class="radio-checkbox-group">
+                <p style="margin: 0 0 5px 0;">Hình thức tham gia:</p>
+                <input type="radio" id="direct" name="attendance" value="direct">
+                <label for="direct">Trực tiếp</label><br>
+                <input type="radio" id="online" name="attendance" value="online">
+                <label for="online">Trực tuyến</label>
+            </div>
+
+            <div class="radio-checkbox-group">
+                <p style="margin: 10px 0 5px 0;">Nội dung quan tâm:</p>
+                <input type="checkbox" id="structure" name="interests" value="structure">
+                <label for="structure">Cấu trúc HTML</label><br>
+                <input type="checkbox" id="form-concept" name="interests" value="form">
+                <label for="form-concept">Biểu mẫu</label><br>
+                <input type="checkbox" id="media" name="interests" value="media">
+                <label for="media">Media</label>
+            </div>
+
+            <div class="form-group">
+                <label for="shift">Ca học:</label>
+                <select id="shift" name="shift">
+                    <option value="">-- Chọn ca học --</option>
+                    <option value="morning">Sáng (8h00 - 11h00)</option>
+                    <option value="afternoon">Chiều (14h00 - 17h00)</option>
+                    <option value="evening">Tối (18h00 - 21h00)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="note">Ghi chú:</label>
+                <textarea id="note" name="note" placeholder="Nhập câu hỏi muốn được giải đáp"></textarea>
+            </div>
+        </fieldset>
+
+        <div class="btn-group">
+            <input type="submit" value="Gửi đăng ký">
+            <input type="reset" value="Nhập lại">
+            <button type="button" disabled>Đã đóng đăng ký</button>
+        </div>
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<table width="100%">
+        <caption>
+             Đây là bảng 2
+        </caption>
+        
+        </tr>
+            <th>Tên</th>
+            <td>Nguyễn phượng loan</td>
+        <tr>
+            <th rowspan="2">Số điện thoại</th>
+            <td>0989898989</td>  
+        </tr>
+        <td>0999999999</td>
+    </table>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 5 - Bảng điểm sinh viên</title>
+    <style>
+        /* CSS thêm cho bảng theo yêu cầu */
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        caption {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        /* CSS tạo điểm nhấn cho trạng thái cần chú ý */
+        .status-warning {
+            background-color: #34614c;
+            color: #cc0000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>BẢNG ĐIỂM CHI TIẾT SINH VIÊN</caption>
+        
+        <tr>
+            <th rowspan="2">STT</th>
+            <th rowspan="2">Họ và tên</th>
+            <th colspan="3">Điểm thành phần</th> <th rowspan="2"> Ghi chú</th>
+        </tr>
+        
+        <tr>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>FORM</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Nguyễn Văn A</td>
+            <td>8.5</td>
+            <td>7.5</td>
+            <td>9.0</td>
+            <td>Đạt</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Trần Thị B</td>
+            <td>9</td>
+            <td>4.0</td>
+            <td>3.5</td>
+            <td class="status-warning">Rớt
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Lê Thanh C</td>
+            <td>5</td>
+            <td>0.0</td>
+            <td>--</td>
+            <td class="status-warning">Rớt
+        </tr>
+    </table>
+
+</body>
+</html>
